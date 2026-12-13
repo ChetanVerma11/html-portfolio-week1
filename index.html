@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chetan Verma | Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #4f46e5;
+            color: #fff;
+            text-align: center;
+            padding: 24px 16px 8px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 24px 16px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        article {
+            flex: 1 1 240px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            padding: 12px;
+        }
+
+        article img {
+            width: 100%;
+            border-radius: 6px;
+        }
+
+        img.profile {
+            width: 120px;
+            border-radius: 50%;
+        }
+
+        form label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 12px;
+            padding: 10px 20px;
+            background: #4f46e5;
+            color: #fff;
+            border: 0;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #111827;
+            color: #fff;
+            text-align: center;
+            padding: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chetan Verma</h1>
+        <p>Aspiring Web Developer</p>
+
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img class="profile"
+                 src="images/profile.svg"
+                 alt="Illustrated avatar of Chetan Verma">
+
+            <p>
+                Hello! I am a student learning web development.
+                I enjoy building clean, simple websites and I am
+                excited to learn HTML, CSS and JavaScript.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3 (learning)</li>
+                <li>JavaScript (learning)</li>
+                <li>Git and GitHub</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="cards">
+
+                <article>
+                    <img src="images/project1.svg"
+                         alt="Banner for the Personal Blog project">
+
+                    <h3>Personal Blog</h3>
+                    <p>A simple blog layout built with semantic HTML.</p>
+                </article>
+
+                <article>
+                    <img src="images/project2.svg"
+                         alt="Banner for the Weather App project">
+
+                    <h3>Weather App</h3>
+                    <p>A page that shows a city's weather forecast.</p>
+                </article>
+
+                <article>
+                    <img src="images/project3.svg"
+                         alt="Banner for the Task Tracker project">
+
+                    <h3>Task Tracker</h3>
+                    <p>A to-do list to organise daily study tasks.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Chetan Verma. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
